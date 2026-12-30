@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+mangum
+pytest
+httpx2
+pydantic-settings
+boto3

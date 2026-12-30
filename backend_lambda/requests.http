@@ -1,0 +1,14 @@
+### Test OpenAPI
+GET http://127.0.0.1:8000/openapi.json
+
+### Test unknown route
+GET http://127.0.0.1:8000/unknown
+
+### Public health (no dependency checks)
+GET http://127.0.0.1:8000/api/health
+
+### Local deep health (checks DynamoDB)
+GET http://127.0.0.1:8000/api/health?deep=true
+
+### Test request ID generation again
+GET http://127.0.0.1:8000/openapi.json

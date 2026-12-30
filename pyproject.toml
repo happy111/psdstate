@@ -1,0 +1,24 @@
+[project]
+name = "psd"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "boto3>=1.45.9",
+    "fastapi>=0.170.1",
+    "httpx>=0.29.0",
+    "httpx2>=2.18.4",
+    "mangum>=0.22.0",
+    "pydantic-settings>=2.16.4",
+    "pytest>=9.2.0",
+    "uvicorn>=0.58.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["backend_lambda/tests"]
+pythonpath = ["backend_lambda"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v"
